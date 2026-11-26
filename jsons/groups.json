@@ -2674,5 +2674,65 @@
     "name": "PS-46_A_TRACK",
     "description": "Add a description here",
     "hidden": false
+  },
+  "imported_wavs/PS-01_A_SEARCH.wav": {
+    "group": "Ungrouped",
+    "name": "PS-01_A_SEARCH",
+    "description": "Add a description here",
+    "hidden": false
+  },
+  "imported_wavs/PS-01_A_TRACK.wav": {
+    "group": "Ungrouped",
+    "name": "PS-01_A_TRACK",
+    "description": "Add a description here",
+    "hidden": false
+  },
+  "imported_wavs/PS-03_A_SEARCH.wav": {
+    "group": "Ungrouped",
+    "name": "PS-03_A_SEARCH",
+    "description": "Add a description here",
+    "hidden": false
+  },
+  "imported_wavs/PS-03_A_TRACK.wav": {
+    "group": "Ungrouped",
+    "name": "PS-03_A_TRACK",
+    "description": "Add a description here",
+    "hidden": false
+  },
+  "imported_wavs/PS-05_A_SEARCH.wav": {
+    "group": "Ungrouped",
+    "name": "PS-05_A_SEARCH",
+    "description": "Add a description here",
+    "hidden": false
+  },
+  "imported_wavs/PS-05_A_TRACK.wav": {
+    "group": "Ungrouped",
+    "name": "PS-05_A_TRACK",
+    "description": "Add a description here",
+    "hidden": false
+  },
+  "imported_wavs/PS-42_A_SEARCH.wav": {
+    "group": "Ungrouped",
+    "name": "PS-42_A_SEARCH",
+    "description": "Add a description here",
+    "hidden": false
+  },
+  "imported_wavs/PS-42_A_TRACK.wav": {
+    "group": "Ungrouped",
+    "name": "PS-42_A_TRACK",
+    "description": "Add a description here",
+    "hidden": false
+  },
+  "imported_wavs/PS-890_SEARCH.wav": {
+    "group": "Ungrouped",
+    "name": "PS-890_SEARCH",
+    "description": "Add a description here",
+    "hidden": false
+  },
+  "imported_wavs/PS-890_TRACK.wav": {
+    "group": "Ungrouped",
+    "name": "PS-890_TRACK",
+    "description": "Add a description here",
+    "hidden": false
   }
 }
