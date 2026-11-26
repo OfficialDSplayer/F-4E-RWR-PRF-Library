@@ -2015,6 +2015,54 @@
     "has_cd_command_guidance": false,
     "undetectable": true
   },
+  "imported_wavs/PS-01_A_SEARCH.wav": {
+    "type": "SEARCH_AND_TRACK",
+    "band": 9.4,
+    "prf_search": 1800.0,
+    "prf_track": 3600.0,
+    "has_cd_command_guidance": false,
+    "undetectable": false
+  },
+  "imported_wavs/PS-01_A_TRACK.wav": {
+    "type": "SEARCH_AND_TRACK",
+    "band": 9.4,
+    "prf_search": 1800.0,
+    "prf_track": 3600.0,
+    "has_cd_command_guidance": false,
+    "undetectable": false
+  },
+  "imported_wavs/PS-03_A_SEARCH.wav": {
+    "type": "SEARCH_AND_TRACK",
+    "band": 9.2,
+    "prf_search": 1500.0,
+    "prf_track": 3000.0,
+    "has_cd_command_guidance": false,
+    "undetectable": false
+  },
+  "imported_wavs/PS-03_A_TRACK.wav": {
+    "type": "SEARCH_AND_TRACK",
+    "band": 9.2,
+    "prf_search": 1500.0,
+    "prf_track": 3000.0,
+    "has_cd_command_guidance": false,
+    "undetectable": false
+  },
+  "imported_wavs/PS-05_A_SEARCH.wav": {
+    "type": "SEARCH_AND_TRACK",
+    "band": 9.6,
+    "prf_search": 10000.0,
+    "prf_track": 15000.0,
+    "has_cd_command_guidance": false,
+    "undetectable": false
+  },
+  "imported_wavs/PS-05_A_TRACK.wav": {
+    "type": "SEARCH_AND_TRACK",
+    "band": 9.6,
+    "prf_search": 10000.0,
+    "prf_track": 15000.0,
+    "has_cd_command_guidance": false,
+    "undetectable": false
+  },
   "imported_wavs/PS-37A_SEARCH.wav": {
     "type": "SEARCH_ONLY",
     "band": 9.05,
@@ -2031,6 +2079,22 @@
     "has_cd_command_guidance": false,
     "undetectable": false
   },
+  "imported_wavs/PS-42_A_SEARCH.wav": {
+    "type": "SEARCH_AND_TRACK",
+    "band": 9.1,
+    "prf_search": 1000.0,
+    "prf_track": 2000.0,
+    "has_cd_command_guidance": false,
+    "undetectable": false
+  },
+  "imported_wavs/PS-42_A_TRACK.wav": {
+    "type": "SEARCH_AND_TRACK",
+    "band": 9.1,
+    "prf_search": 1000.0,
+    "prf_track": 2000.0,
+    "has_cd_command_guidance": false,
+    "undetectable": false
+  },
   "imported_wavs/PS-46_A_SEARCH.wav": {
     "type": "SEARCH_AND_TRACK",
     "band": 9.3,
@@ -2044,6 +2108,22 @@
     "band": 9.3,
     "prf_search": 3000.0,
     "prf_track": 12000.0,
+    "has_cd_command_guidance": false,
+    "undetectable": false
+  },
+  "imported_wavs/PS-890_SEARCH.wav": {
+    "type": "SEARCH_ONLY",
+    "band": 3.1,
+    "prf_search": 3000.0,
+    "prf_track": 3000.0,
+    "has_cd_command_guidance": false,
+    "undetectable": false
+  },
+  "imported_wavs/PS-890_TRACK.wav": {
+    "type": "SEARCH_ONLY",
+    "band": 3.1,
+    "prf_search": 3000.0,
+    "prf_track": 3000.0,
     "has_cd_command_guidance": false,
     "undetectable": false
   },
