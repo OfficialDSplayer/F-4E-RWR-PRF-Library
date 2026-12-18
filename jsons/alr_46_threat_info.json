@@ -863,6 +863,22 @@
     "has_cd_command_guidance": false,
     "undetectable": false
   },
+  "imported_wavs/APG_502_SEARCH.wav": {
+    "type": "SEARCH_AND_TRACK",
+    "band": 9.05,
+    "prf_search": 1000.0,
+    "prf_track": 1300.0,
+    "has_cd_command_guidance": false,
+    "undetectable": false
+  },
+  "imported_wavs/APG_502_TRACK.wav": {
+    "type": "SEARCH_AND_TRACK",
+    "band": 9.05,
+    "prf_search": 1000.0,
+    "prf_track": 1300.0,
+    "has_cd_command_guidance": false,
+    "undetectable": false
+  },
   "imported_wavs/APN_241v_SEARCH.wav": {
     "type": "SEARCH_ONLY",
     "band": 9.355,
@@ -892,6 +908,22 @@
     "band": 16.275,
     "prf_search": 2885.0,
     "prf_track": 2885.0,
+    "has_cd_command_guidance": false,
+    "undetectable": false
+  },
+  "imported_wavs/ASG_14T1_SEARCH.wav": {
+    "type": "SEARCH_AND_TRACK",
+    "band": 9.42,
+    "prf_search": 1000.0,
+    "prf_track": 1300.0,
+    "has_cd_command_guidance": false,
+    "undetectable": false
+  },
+  "imported_wavs/ASG_14T1_TRACK.wav": {
+    "type": "SEARCH_AND_TRACK",
+    "band": 9.42,
+    "prf_search": 1000.0,
+    "prf_track": 1300.0,
     "has_cd_command_guidance": false,
     "undetectable": false
   },
@@ -1055,6 +1087,38 @@
     "has_cd_command_guidance": false,
     "undetectable": false
   },
+  "imported_wavs/CH MR-320 Topaz-2V air_SEARCH.wav": {
+    "type": "SEARCH_AND_TRACK",
+    "band": 11.77172154912,
+    "prf_search": 404.67625899281,
+    "prf_track": 539.56834532374,
+    "has_cd_command_guidance": false,
+    "undetectable": false
+  },
+  "imported_wavs/CH MR-320 Topaz-2V air_TRACK.wav": {
+    "type": "SEARCH_AND_TRACK",
+    "band": 11.77172154912,
+    "prf_search": 404.67625899281,
+    "prf_track": 539.56834532374,
+    "has_cd_command_guidance": false,
+    "undetectable": false
+  },
+  "imported_wavs/CH MR-320 Topaz-2V surface_SEARCH.wav": {
+    "type": "SEARCH_ONLY",
+    "band": 2.5790581987976,
+    "prf_search": 2812.5,
+    "prf_track": 3750.0,
+    "has_cd_command_guidance": false,
+    "undetectable": false
+  },
+  "imported_wavs/CH MR-320 Topaz-2V surface_TRACK.wav": {
+    "type": "SEARCH_ONLY",
+    "band": 2.5790581987976,
+    "prf_search": 2812.5,
+    "prf_track": 3750.0,
+    "has_cd_command_guidance": false,
+    "undetectable": false
+  },
   "imported_wavs/CH Obzor surface_SEARCH.wav": {
     "type": "SEARCH_ONLY",
     "band": 3.5,
@@ -1068,6 +1132,22 @@
     "band": 3.5,
     "prf_search": 600.0,
     "prf_track": 600.0,
+    "has_cd_command_guidance": false,
+    "undetectable": false
+  },
+  "imported_wavs/CH PGZ-09 air_SEARCH.wav": {
+    "type": "SEARCH_AND_TRACK",
+    "band": 9.2184209723197,
+    "prf_search": 5625.0,
+    "prf_track": 7500.0,
+    "has_cd_command_guidance": false,
+    "undetectable": false
+  },
+  "imported_wavs/CH PGZ-09 air_TRACK.wav": {
+    "type": "SEARCH_AND_TRACK",
+    "band": 9.2184209723197,
+    "prf_search": 5625.0,
+    "prf_track": 7500.0,
     "has_cd_command_guidance": false,
     "undetectable": false
   },
