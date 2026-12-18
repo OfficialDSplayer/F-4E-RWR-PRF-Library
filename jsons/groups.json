@@ -2734,5 +2734,65 @@
     "name": "PS-890_TRACK",
     "description": "Add a description here",
     "hidden": false
+  },
+  "imported_wavs/APG_502_SEARCH.wav": {
+    "group": "Ungrouped",
+    "name": "APG_502_SEARCH",
+    "description": "Add a description here",
+    "hidden": false
+  },
+  "imported_wavs/APG_502_TRACK.wav": {
+    "group": "Ungrouped",
+    "name": "APG_502_TRACK",
+    "description": "Add a description here",
+    "hidden": false
+  },
+  "imported_wavs/ASG_14T1_SEARCH.wav": {
+    "group": "Ungrouped",
+    "name": "ASG_14T1_SEARCH",
+    "description": "Add a description here",
+    "hidden": false
+  },
+  "imported_wavs/ASG_14T1_TRACK.wav": {
+    "group": "Ungrouped",
+    "name": "ASG_14T1_TRACK",
+    "description": "Add a description here",
+    "hidden": false
+  },
+  "imported_wavs/CH MR-320 Topaz-2V air_SEARCH.wav": {
+    "group": "Ungrouped",
+    "name": "CH MR-320 Topaz-2V air_SEARCH",
+    "description": "Add a description here",
+    "hidden": false
+  },
+  "imported_wavs/CH MR-320 Topaz-2V air_TRACK.wav": {
+    "group": "Ungrouped",
+    "name": "CH MR-320 Topaz-2V air_TRACK",
+    "description": "Add a description here",
+    "hidden": false
+  },
+  "imported_wavs/CH MR-320 Topaz-2V surface_SEARCH.wav": {
+    "group": "Ungrouped",
+    "name": "CH MR-320 Topaz-2V surface_SEARCH",
+    "description": "Add a description here",
+    "hidden": false
+  },
+  "imported_wavs/CH MR-320 Topaz-2V surface_TRACK.wav": {
+    "group": "Ungrouped",
+    "name": "CH MR-320 Topaz-2V surface_TRACK",
+    "description": "Add a description here",
+    "hidden": false
+  },
+  "imported_wavs/CH PGZ-09 air_SEARCH.wav": {
+    "group": "Ungrouped",
+    "name": "CH PGZ-09 air_SEARCH",
+    "description": "Add a description here",
+    "hidden": false
+  },
+  "imported_wavs/CH PGZ-09 air_TRACK.wav": {
+    "group": "Ungrouped",
+    "name": "CH PGZ-09 air_TRACK",
+    "description": "Add a description here",
+    "hidden": false
   }
 }
